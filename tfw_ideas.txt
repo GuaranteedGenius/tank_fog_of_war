@@ -1,0 +1,69 @@
+Item ideas for “reveal without perfect certainty” (Battleship-ish fog-of-war)
+
+Below are items that reduce uncertainty instead of just saying “enemy is exactly here.” Each one creates information you can exploit, but usually with counterplay or decay.
+
+A) Radar / scanning that’s “fuzzy”
+
+Ping Sonar (Area Confirmation)
+Choose a circular area → returns “contact/no contact” (or “1+ contacts”) but not exact position. Great for Battleship vibes.
+
+Heatmap Sweep (Probability Reveal)
+Temporarily overlays a coarse grid heatmap (hotter = more likely). It’s intentionally imprecise and fades quickly.
+
+Triangulation Pings (Two-turn intel)
+First ping gives you a ring (enemy is somewhere at distance D). Second ping next turn gives another ring. Intersections narrow it down, but enemy movement breaks certainty.
+
+Signal Jam Echo (False positives included)
+A sweep that reveals “blips,” but some are decoys/noise. Player learns patterns and uses context.
+
+B) “Reveal after your turn / before theirs”
+
+Recon Plane Flyover (Delayed Snapshot)
+Marks enemy positions after you finish your turn (so you can’t instantly nuke them), then they move and break the snapshot.
+
+Balloon Radar (Slow build + drift)
+Launch balloon; it rises over time and sends periodic pings. Wind drift means coverage shifts, and enemies can shoot it down.
+
+Satellite Pass (Scheduled intel)
+A pass happens on a known timer (every N turns). It reveals a wide strip, but you can’t choose the exact moment—adds planning.
+
+C) “Track movement, not location”
+
+Tread Sensor Mines (Tripwire intel)
+Place hidden sensors. If an enemy crosses, you get a direction arrow + rough speed class (“fast/slow”), not a pin.
+
+Seismic Spike (Distance-to-nearest)
+Deploy a spike: each turn it reports distance to the nearest enemy (rounded). You infer trajectories.
+
+Shell Casing Analysis (After-impact clue)
+When an enemy fires, you briefly see a bearing cone of where the shot came from, not exact origin.
+
+D) “See through fog but with constraints”
+
+Flares (Line-of-sight reveal)
+Fire a flare that illuminates a cone/strip for 1 turn. Enemies can duck behind cover, so positioning matters.
+
+Scout Drone (Manual camera, limited fuel)
+You pilot a drone briefly, but it only reveals what it “sees” in a narrow view and can be shot down.
+
+Radio Intercept (Comms leak)
+Reveals intent, not location: “Enemy moved,” “Enemy used item,” “Heavy tank nearby” (class-based hint).
+
+E) Counterplay + mind games (keeps it from becoming solved)
+
+Decoy Beacon (Fake blip generator)
+Places a signal source that shows up on radar pings. Lets players bluff and punish overconfidence.
+
+Smoke Screen / Jamming Field (Anti-reveal)
+Creates an area where scans return noise or reduced accuracy (larger error radius).
+
+Thermal Dampener (Hide after moving)
+Enemy can move normally but leaves no “trail” intel that turn—good defensive item.
+
+F) Information as “soft locking,” not coordinates
+
+Grid Lock (Area denial)
+Not a reveal—forces enemy movement options to shrink (e.g., mines, sticky terrain), making your next scan more meaningful.
+
+Magnetic Anomaly (Vehicle-sized clue)
+Reports “large metal mass detected” in a sector—tells you “a tank is probably here,” not which tank or exact tile.
